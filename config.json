@@ -1,0 +1,28 @@
+{
+  "trading_pairs": ["BTCUSDT", "ETHUSDT", "BNBUSDT"],
+  "interval": "1h",
+  "fast_ma_period": 10,
+  "slow_ma_period": 30,
+  "initial_balance": 10000.0,
+  "trade_size_percent": 10.0,
+  "loop_interval_seconds": 60,
+  "binance": {
+    "base_url": "https://api.binance.com",
+    "klines_limit": 100,
+    "request_timeout": 10,
+    "max_retries": 3,
+    "retry_delay_seconds": 5,
+    "real_trading": false
+  },
+  "telegram": {
+    "enabled": true,
+    "parse_mode": "HTML"
+  },
+  "logging": {
+    "log_dir": "logs",
+    "log_file": "bot.log",
+    "level": "INFO",
+    "max_bytes": 5242880,
+    "backup_count": 3
+  }
+}

@@ -1,0 +1,12 @@
+# Core HTTP / data libraries
+requests==2.32.3
+pandas==2.2.3
+
+# Telegram notifications
+python-telegram-bot==21.6
+
+# Task scheduling
+schedule==1.2.2
+
+# Environment variable management
+python-dotenv==1.0.1
